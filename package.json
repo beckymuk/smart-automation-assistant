@@ -1,0 +1,20 @@
+{
+  "name": "smart-automation-assistant",
+  "version": "1.0.0",
+  "description": "Backend system for scheduling and automating messages",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "bull": "^4.11.4",
+    "nodemailer": "^6.9.7",
+    "dotenv": "^16.3.1",
+    "winston": "^3.11.0",
+    "cors": "^2.8.5",
+    "helmet": "^7.0.0",
+    "uuid": "^9.0.1"
+  }
+}
